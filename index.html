@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ShopSphere — Marketplace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="top">Free shipping on orders over $75 <span>Sell on ShopSphere · Help Center</span></div>
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom">
+        <div class="container py-2"><a class="navbar-brand fw-bold fs-3" href="#">Shop<span>Sphere</span></a><button
+                class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <form class="search mx-lg-4 my-3 my-lg-0 flex-grow-1" id="search"><input id="q"
+                        placeholder="Search products, brands and categories"><button>⌕</button></form>
+                <ul class="navbar-nav align-items-lg-center">
+                    <li><a class="nav-link" href="#categories">Categories</a></li>
+                    <li><a class="nav-link" href="#products">Deals</a></li>
+                    <li><a class="nav-link" href="#seller">Sell</a></li>
+                    <li><button id="cartBtn" class="cart">🛒 <b id="count">0</b></button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6"><small class="eyebrow">NEW SEASON · 2026</small>
+                    <h1>Everything you need.<br><em>One better place.</em></h1>
+                    <p>Discover products from independent brands and trusted sellers. A marketplace experience built
+                        around search, trust and simple checkout.</p><a href="#products"
+                        class="btn btn-dark rounded-pill px-4 py-3">Shop collection →</a>
+                    <div class="stats">
+                        <div><b>12k+</b><small>Products</small></div>
+                        <div><b>2.4k</b><small>Sellers</small></div>
+                        <div><b>4.9/5</b><small>Rating</small></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-art">
+                        <div class="product-poster">
+                            <small>FEATURED</small><strong>FORM<br>FOLLOWS<br>FUNCTION</strong><span>Curated essentials
+                                for modern living.</span></div><b class="price-float">$129</b><b class="tag-float">Top
+                            rated ★</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section id="categories" class="section">
+        <div class="container">
+            <div class="head">
+                <div><small class="eyebrow">SHOP BY CATEGORY</small>
+                    <h2>Find your next favorite.</h2>
+                </div><a href="#products">View all →</a>
+            </div>
+            <div class="row g-3">
+                <div class="col-6 col-md-3"><a class="cat c1" data-cat="Electronics"><b>Electronics</b><small>1,240
+                            items</small></a></div>
+                <div class="col-6 col-md-3"><a class="cat c2" data-cat="Fashion"><b>Fashion</b><small>3,820
+                            items</small></a></div>
+                <div class="col-6 col-md-3"><a class="cat c3" data-cat="Home"><b>Home & Living</b><small>2,140
+                            items</small></a></div>
+                <div class="col-6 col-md-3"><a class="cat c4" data-cat="Beauty"><b>Beauty</b><small>980
+                            items</small></a></div>
+            </div>
+        </div>
+    </section>
+    <section id="products" class="section products">
+        <div class="container">
+            <div class="head">
+                <div><small class="eyebrow">TRENDING NOW</small>
+                    <h2>Products people love.</h2>
+                </div>
+                <div id="filters"><button class="filter active" data-filter="All">All</button><button class="filter"
+                        data-filter="Electronics">Tech</button><button class="filter"
+                        data-filter="Fashion">Fashion</button><button class="filter"
+                        data-filter="Home">Home</button><button class="filter" data-filter="Beauty">Beauty</button>
+                </div>
+            </div>
+            <div class="row g-4" id="grid"></div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="deal">
+                <div><small class="eyebrow">WEEKEND DROP</small>
+                    <h2>Up to 40% off<br>selected essentials.</h2>
+                    <p>Limited offers from verified sellers.</p><a class="btn btn-light rounded-pill px-4"
+                        href="#products">Shop deals →</a>
+                </div><strong>40<small>%</small></strong>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div class="head">
+                <div><small class="eyebrow">WHY SHOPSPHERE</small>
+                    <h2>Built around trust.</h2>
+                </div>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="feature"><i>✓</i>
+                        <h3>Verified sellers</h3>
+                        <p>Seller profiles, ratings and clear product information help shoppers buy with confidence.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature"><i>↻</i>
+                        <h3>Easy returns</h3>
+                        <p>Simple return flows and order tracking keep the post-purchase experience clear.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature"><i>⚡</i>
+                        <h3>Fast checkout</h3>
+                        <p>Designed for fewer steps and a smooth mobile shopping experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="seller" class="section seller">
+        <div class="container">
+            <div class="seller-box">
+                <div><small class="eyebrow">FOR SELLERS</small>
+                    <h2>Turn your products<br>into a business.</h2>
+                    <p>Manage products, orders, inventory and performance from one clean dashboard.</p><a
+                        href="#dashboard" class="btn btn-dark rounded-pill px-4">Explore seller dashboard →</a>
+                </div>
+                <div class="mini"><b>Store overview</b>
+                    <h3>$24,860</h3><small>Revenue <span>+18.4%</span></small>
+                    <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="dashboard" class="section">
+        <div class="container">
+            <div class="head">
+                <div><small class="eyebrow">SELLER CONSOLE</small>
+                    <h2>Dashboard preview.</h2>
+                </div>
+            </div>
+            <div class="dashboard">
+                <aside><b>SHOPSPHERE</b><a
+                        class="active">Overview</a><a>Orders</a><a>Products</a><a>Customers</a><a>Analytics</a><a>Settings</a>
+                </aside>
+                <main>
+                    <div class="dashhead">
+                        <div><small>Good morning, seller</small>
+                            <h3>Store overview</h3>
+                        </div><button class="btn btn-dark rounded-pill">+ Add product</button>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="stat"><small>Total sales</small><b>$48,920</b><span>+12.8%</span></div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat"><small>Orders</small><b>1,284</b><span>+8.2%</span></div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat"><small>Customers</small><b>3,642</b><span>+15.1%</span></div>
+                        </div>
+                    </div>
+                    <div class="row g-3 mt-1">
+                        <div class="col-lg-8">
+                            <div class="chart"><b>Sales overview</b><svg viewBox="0 0 700 220"
+                                    preserveAspectRatio="none">
+                                    <polyline
+                                        points="0,190 80,160 150,175 220,110 300,135 380,85 450,105 520,55 600,80 700,25"
+                                        fill="none" stroke="#b8e85c" stroke-width="5" />
+                                </svg></div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="orders"><b>Recent orders</b>
+                                <p>#10482 <strong>$249</strong></p>
+                                <p>#10481 <strong>$89</strong></p>
+                                <p>#10480 <strong>$420</strong></p>
+                                <p>#10479 <strong>$129</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+    <footer id="footer">
+        <div class="container">
+            <div class="foot">
+                <div><a class="brand">Shop<span>Sphere</span></a>
+                    <p>Modern marketplace experience for shoppers and independent sellers.</p>
+                </div>
+                <div><b>Marketplace</b><a>All products</a><a>Deals</a><a>Categories</a></div>
+                <div><b>Company</b><a>About</a><a>Careers</a><a>Contact</a></div>
+                <div><b>Support</b><a>Help Center</a><a>Shipping</a><a>Returns</a></div>
+            </div>
+            <div class="copy">© 2026 ShopSphere · Portfolio project · HTML + CSS + Bootstrap + JavaScript</div>
+        </div>
+    </footer>
+    <div class="offcanvas offcanvas-end" id="cartCanvas">
+        <div class="offcanvas-header">
+            <h5>Your cart</h5><button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="items">
+                <p class="text-secondary">Your cart is empty.</p>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between"><b>Total</b><b id="total">$0</b></div><button
+                class="btn btn-dark w-100 rounded-pill mt-3">Proceed to checkout</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
